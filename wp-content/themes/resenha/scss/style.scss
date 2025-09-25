@@ -1,0 +1,87 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap");
+
+* {
+    -webkit-font-smoothing: antialiased;
+    box-sizing: border-box;
+}
+
+$primary-color: #1a1a1a;
+$secondary-color: #115b36;
+$light-color: #18ff74;
+$white: #ffffff;
+$border-radius: 8px;
+$box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+$transition: all 0.3s ease;
+
+// Mixins
+@mixin flex-start-center {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+@mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+// Media queries
+@mixin tablet {
+    @media (max-width: 768px) {
+        @content;
+    }
+}
+
+@mixin mobile {
+    @media (max-width: 480px) {
+        @content;
+    }
+}
+
+// Reset and base styles
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Lato", sans-serif;
+    line-height: 1.6;
+    color: $primary-color;
+    background-color: $white;
+}
+
+.container {
+    padding: 0 5rem;
+
+    @include tablet {
+        padding: 0 1.5rem;
+    }
+}
+
+// Header
+header {
+}
+
+// Footer
+footer {
+}
+
+.error-404 {
+    padding-top: 120px;
+    text-align: center;
+
+    .title {
+        font-size: 180px;
+        line-height: 180px;
+        font-weight: 400;
+    }
+
+    p {
+        font-size: 25px;
+        line-height: 25px;
+        margin-top: 50px;
+    }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "resenha-wp-theme",
+  "version": "1.0.0",
+  "description": "A Wordpress theme",
+  "scripts": {
+    "build-css": "sass scss/style.scss style.css",
+    "watch-css": "sass --watch scss/style.scss:style.css",
+    "build": "npm run build-css",
+    "dev": "gulp",
+    "watch": "gulp watch"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "browser-sync": "^3.0.4",
+    "cssnano": "^7.1.1",
+    "gulp": "^5.0.1",
+    "gulp-concat": "^2.6.1",
+    "gulp-postcss": "^10.0.0",
+    "gulp-sourcemaps": "^3.0.0",
+    "gulp-uglify": "^3.0.2",
+    "sass": "^1.93.2"
+  },
+  "dependencies": {
+    "gulp-sass": "^6.0.1"
+  }
+}
